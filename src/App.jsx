@@ -343,7 +343,7 @@ const PhygitalExperiments = ({ onBack }) => {
         </div>
       </nav>
 
-      <div className="flex-1 flex justify-center">
+      <div className="flex-1 flex justify-center pr-24">
         <main className="px-12 py-32 max-w-5xl w-full">
           <div className="flex gap-12 items-start relative">
 
@@ -575,7 +575,7 @@ const App = () => {
         <Routes>
           <Route path="/lab" element={<PhygitalExperiments onBack={() => navigate('/')} />} />
           <Route path="/" element={
-            <div className="flex justify-center">
+            <div className="flex justify-center pr-24">
               <main className="px-12 py-16 max-w-5xl w-full">
                 <header className="mb-24 relative">
                   <MotionWrapper type="fade-in">
